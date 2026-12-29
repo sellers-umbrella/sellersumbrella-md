@@ -21,7 +21,7 @@ await rm("public", { recursive: true, force: true });
 for (const url of urls) {
   try {
     const td = new TurndownService({ headingStyle: "atx", bulletListMarker: "-" });
-    td.remove((n) => drop.includes(n.nodeName.toUpperCase()) || /(^|\s)w-nav(\s|$)/.test(n.getAttribute("class") || ""));
+    td.remove((n) => drop.includes(n.nodeName.toUpperCase()) || /(^|\s)(w-nav|navbar-wrap|footer|hide|w-condition-invisible|read-time-content)(\s|$)/.test(n.getAttribute("class") || ""));
     td.addRule("absoluteLinks", {
       filter: (n) => n.nodeName === "A" && n.getAttribute("href"),
       replacement: (text, n) => {
