@@ -269,9 +269,9 @@ Amazon Trends
 
 [## Amazon Q1 2027 Strategy: A 90-Day Post-Holiday Plan for Sellers January brings gift card shoppers, holiday returns and new Amazon fees at the same time. This 90-day plan shows sellers what to do each week from late December to the end of March, covering returns, PPC, pricing, inventory, listings and spring demand.](https://sellersumbrella.com/post/amazon-q1-2027-strategy)
 
-[December 19, 2026 6 minutes ## Amazon Seller Central Updates 2027: All New Features, Policies and Changes Sellers Need to Know](https://sellersumbrella.com/resources/amazon-seller-central-updates-2027-all-new-features-policies-and-changes-sellers-need-to-know)
+[December 19, 2026 20 minutes ## Amazon Seller Central Updates 2027: All New Features, Policies and Changes Sellers Need to Know](https://sellersumbrella.com/resources/amazon-seller-central-updates-2027-all-new-features-policies-and-changes-sellers-need-to-know)
 
-[November 19, 2026 6 minutes ## Amazon FBA Barcode Policy Change 2026: New FNSKU Requirements for Resellers](https://sellersumbrella.com/resources/amazon-fba-barcode-policy-change-2026)
+[November 19, 2026 16 minutes ## Amazon FBA Barcode Policy Change 2026: New FNSKU Requirements for Resellers](https://sellersumbrella.com/resources/amazon-fba-barcode-policy-change-2026)
 
 [Explore more Insights](https://sellersumbrella.com/blog)
 

@@ -29,13 +29,13 @@ February 23, 2026
 
 February 23, 2026
 
-6 minutes
+5 minutes
 
 ### Amazon PPC Audit: 25 Questions Before You Spend More
 
 February 2, 2026
 
-6 minutes
+2 minutes
 
 ### Amazon Now: India Model Comes to the USA – Dec 2025
 
@@ -43,7 +43,7 @@ February 11, 2026
 
 February 2, 2026
 
-6 minutes
+2 minutes
 
 ### Simplify Fee Tracking With Amazon's Fee Explainer Tool
 
@@ -51,7 +51,7 @@ February 25, 2026
 
 February 2, 2026
 
-6 minutes
+2 minutes
 
 ### Amazon Brand Store Shifts Focus to Sales – Dec 2025
 
@@ -59,7 +59,7 @@ February 7, 2026
 
 February 2, 2026
 
-6 minutes
+2 minutes
 
 ### How Amazon's Return Update Affects High-Value SKUs
 
@@ -67,7 +67,7 @@ February 17, 2026
 
 February 2, 2026
 
-6 minutes
+2 minutes
 
 ### Amazon Review Sharing Update for Variations – Jan 2026
 
@@ -75,7 +75,7 @@ February 20, 2026
 
 February 2, 2026
 
-6 minutes
+20 minutes
 
 ### TikTok Shop Ends Self-Fulfillment in US – Jan 2026
 
@@ -83,7 +83,7 @@ December 30, 2025
 
 February 2, 2026
 
-6 minutes
+2 minutes
 
 ### Amazon Europe Spring Sale 2026: Dates & Seller Rules
 
@@ -91,13 +91,13 @@ February 10, 2026
 
 ### Latest updates
 
-[December 19, 2026 6 minutes #### Amazon Seller Central Updates 2027: All New Features, Policies and Changes Sellers Need to Know Amazon is introducing several important Seller Central changes for 2027, covering FBA fees, product bundling, listing image compliance, AI-powered seller tools, advertising and marketplace management. This guide explains the confirmed updates, their effective dates and how sellers can prepare.](https://sellersumbrella.com/resources/amazon-seller-central-updates-2027-all-new-features-policies-and-changes-sellers-need-to-know)
+[December 19, 2026 20 minutes #### Amazon Seller Central Updates 2027: All New Features, Policies and Changes Sellers Need to Know Amazon is introducing several important Seller Central changes for 2027, covering FBA fees, product bundling, listing image compliance, AI-powered seller tools, advertising and marketplace management. This guide explains the confirmed updates, their effective dates and how sellers can prepare.](https://sellersumbrella.com/resources/amazon-seller-central-updates-2027-all-new-features-policies-and-changes-sellers-need-to-know)
 
-[November 19, 2026 6 minutes #### Amazon FBA Barcode Policy Change 2026: New FNSKU Requirements for Resellers From March 31, 2026, Amazon requires resellers to use FNSKU barcode labels for new FBA shipments, even if products already have UPC or EAN barcodes. Eligible brand owners enrolled in Brand Registry can continue using manufacturer barcodes, subject to Amazon's requirements.](https://sellersumbrella.com/resources/amazon-fba-barcode-policy-change-2026)
+[November 19, 2026 16 minutes #### Amazon FBA Barcode Policy Change 2026: New FNSKU Requirements for Resellers From March 31, 2026, Amazon requires resellers to use FNSKU barcode labels for new FBA shipments, even if products already have UPC or EAN barcodes. Eligible brand owners enrolled in Brand Registry can continue using manufacturer barcodes, subject to Amazon's requirements.](https://sellersumbrella.com/resources/amazon-fba-barcode-policy-change-2026)
 
-[November 19, 2026 6 minutes #### FBA Fees Increasing in 2027: Complete Guide to Amazon Seller Fee Changes, New Rates and Profitability Impact Amazon FBA fees are increasing in 2027, raising fulfilment, storage and inventory costs. Sellers should review product margins, optimise inventory and adjust pricing strategies to protect profitability.](https://sellersumbrella.com/resources/fba-fees-increasing-in-2027)
+[November 19, 2026 29 minutes #### FBA Fees Increasing in 2027: Complete Guide to Amazon Seller Fee Changes, New Rates and Profitability Impact Amazon FBA fees are increasing in 2027, raising fulfilment, storage and inventory costs. Sellers should review product margins, optimise inventory and adjust pricing strategies to protect profitability.](https://sellersumbrella.com/resources/fba-fees-increasing-in-2027)
 
-[October 26, 2026 6 minutes #### Amazon PPC Campaign Intelligence: How Amazon's New AI Dashboard Helps Sellers Optimize Ads Amazon's new AI-powered campaign intelligence dashboard helps sellers identify PPC performance issues and receive recommendations for targeting, bids, and budgets. Learn how to evaluate AI suggestions, optimize advertising costs, improve campaign performance, and make data-driven decisions without compromising profitability.](https://sellersumbrella.com/resources/amazon-ppc-campaign-intelligence-how-amazons-new-ai-dashboard-helps-sellers-optimize-ads)
+[October 26, 2026 16 minutes #### Amazon PPC Campaign Intelligence: How Amazon's New AI Dashboard Helps Sellers Optimize Ads Amazon's new AI-powered campaign intelligence dashboard helps sellers identify PPC performance issues and receive recommendations for targeting, bids, and budgets. Learn how to evaluate AI suggestions, optimize advertising costs, improve campaign performance, and make data-driven decisions without compromising profitability.](https://sellersumbrella.com/resources/amazon-ppc-campaign-intelligence-how-amazons-new-ai-dashboard-helps-sellers-optimize-ads)
 
  
 
